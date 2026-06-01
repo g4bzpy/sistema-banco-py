@@ -1,0 +1,30 @@
+saldo = 100 
+
+while True:    
+    print ( "1 - saldo") 
+    print ("2 - depositar") 
+    print ("3 - sacar") 
+    print ("4 - sair") 
+    
+    escolha = input ("escolha uma opção: ")
+    if escolha == "1": 
+        print (saldo)
+
+ 
+    if escolha == "2":
+         valor = int(input("digite um valor")) 
+         saldo = saldo + valor  
+
+
+    if escolha == "3": 
+        valor = int(input("digite um valor") ) 
+
+        if valor <= saldo: 
+              saldo = saldo - valor 
+         
+        else: 
+              print ("saldo insuficiente") 
+             
+
+    if escolha == "4": 
+        break  
